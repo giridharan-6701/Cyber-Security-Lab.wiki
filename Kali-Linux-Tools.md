@@ -96,3 +96,23 @@ gobuster command format: `gobuster dir -u <target-machine-ip> -w <wordlist-locat
 ![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/135a2aa7-9475-4961-ac8a-ef504ddba308)
 
 Here `dir` flag denotes directory, `-u` denotes the url, `-w` denotes the wordlist, `-x` denotes the extension.
+
+***
+
+### > Whatweb
+
+WhatWeb is a reconnaissance tool used for web fingerprinting and information gathering. It analyzes web applications to identify technologies, frameworks, and components used in their construction. By examining HTTP headers, HTML, and other page elements, WhatWeb provides insights into the target's stack, enabling security professionals to assess potential vulnerabilities.
+
+`whatweb -a 1 www.amrita.edu`
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/8c4b3e3b-36b8-4a4f-9fd0-f1d67a8557f2)
+
+***
+
+### > Burpsuite
+
+Burp Suite is a popular web application security testing tool used for identifying vulnerabilities. It provides features for scanning, crawling, and manipulating web applications during penetration testing. Burp Suite allows security professionals to intercept and modify web traffic, analyze requests and responses, and discover potential security issues like SQL injection and cross-site scripting.
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/43ad8d1e-0f6d-416a-a3e9-5b2bc0eb4d72)
+
+
