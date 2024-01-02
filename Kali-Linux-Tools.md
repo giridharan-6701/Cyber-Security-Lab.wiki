@@ -158,6 +158,61 @@ Getting the total database tables for the website:
 
 ***
 
+## 5. Password Attacks
+
+### > Hashcat
+
+Hashcat is a popular open-source password recovery tool that uses brute-force and dictionary attacks to crack password hashes. It supports a wide range of hashing algorithms and can utilize the computing power of GPUs for faster cracking. Hashcat is often employed for security audits and penetration testing to assess the strength of passwords and identify potential vulnerabilities in systems. Its versatility and speed make it a valuable tool for cybersecurity professionals.
+
+Hashcat general command syntax is: `hashcat -m value -a value hashfile wordlist`
+
+`-m` flag specfies the hash mode and `-a` flag denotes the attack type.
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/c54a5df1-eb67-4656-99ce-523fd603163b)
+
+`hashcat -m 0 Dictionary_hashes.txt -a 0 /usr/share/wordlists/rockyou.txt`
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/aaa8954e-64fd-4cf2-83d5-8d82588efffb)
+
+***
+
+### > Hydra
+
+Hydra is a powerful and versatile password-cracking tool used for online attacks against various network protocols. It supports multiple attack types, including brute-force, dictionary attacks, and hybrid attacks, making it effective for gaining unauthorized access to systems and services. Hydra is known for its flexibility, enabling users to target a wide range of protocols such as HTTP, FTP, SSH, and more, making it a popular choice for security professionals and attackers alike in penetration testing and security assessments.
+
+Hydra Syntax Format: `hydra -l <username> -p <password> ftp(type of Service)://<target_ip>`
+
+`-l` Denotes username, `-L` denotes list of usernames.
+`-p` Denotes single password, `-P` denotes list of passwords.
+Types of Service Can be HTTP, SSH, FTP, etc.
+
+For this Demonstration, we are going to create a new user and trying to brute force ssh Login.
+ 
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/d0eff078-8f22-4800-a102-30007b2404d4)
+
+***
+
+### > JohnTheRipper
+
+John the Ripper is a widely used open-source password cracking tool. It employs various attack methods, such as dictionary attacks and brute force, to discover weak passwords. John the Ripper supports multiple hash algorithms and is known for its speed and versatility in password cracking tasks. It's commonly used by security professionals and penetration testers to assess the strength of passwords and enhance overall system security.
+
+Example: Cracking the Password from id_rsa ssh Private Key
+
+For this Attack there is a module `ssh2john` in JohnTheRipper which will generate the hash for the private key.
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/a0f472cb-f781-4f7b-bfb0-e7b8fef66ea7)
+
+Command to Generate Hash for this Private key is `ssh2john id_rsa > hash.txt `
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/6071d2d2-2fd7-45f8-ade9-df26f17fa155)
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/74e58989-becc-42da-a75f-6ba4582a6c92)
+
+To Crack the Password from the obtained hash, type the following command: `john --wordlist=/usr/share/wordlists/rockyou.txt hash.txt`
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/542fe0d1-ef2a-49ca-8fb0-a2c47b02d86f)
+
+
 ## 8. Exploitation Tools
 
 ### > Metasploit Framework
@@ -189,6 +244,8 @@ To Verify Our Attack is Successful We can see the IPCONFIG on the shell, and we 
 
 ![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/e23f9cd0-8dc1-49ee-93e8-3f680e3227a5)
 
+***
+
 ### > Searchsploit
 
 Searchsploit is a command-line utility within the Metasploit Framework that enables users to search a local repository of known exploits and vulnerabilities. It helps security professionals quickly locate and retrieve relevant exploit code, making it a valuable tool for penetration testing and vulnerability research. Users can search for specific vulnerabilities to identify associated exploit scripts, simplifying the process of testing and securing systems. Though Metasploit is an automated way of attacking a system and give a shell, In Searchsploit we need to search for specific vulnerability, and we need to import to our current Working Directory and find a way to run the exploit in the target system.
@@ -196,3 +253,5 @@ Searchsploit is a command-line utility within the Metasploit Framework that enab
 ![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/91f9697a-4113-4d10-a34d-3cd1d7dccee1)
 
 To Use the Exploit in the Search list type the following command `searchsploit -m /location/of/Exploit`
+
+***
