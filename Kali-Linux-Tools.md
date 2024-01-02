@@ -1,0 +1,98 @@
+In Kali Linux Tools are Categorized into 13 sections:
+## 1. Information Gathering
+### > **Nmap Tool**
+
+Nmap [Network Mapper] is an open-Source tool used for network exploration and security auditing. It can also use for port scanning and also there is a variety of options available in Nmap like Stealth Scan, OS detection Scan, Aggression mode scan and also, we can check the version of the software running in a specific port and Nmap also has built-in scripts which can used to check whether the target system has vulnerabilities. Example: We can check if anonymous ftp login is available in the Target System by adding the following flag –-script=ftp-anon. 
+
+`nmap -sV scanme.nmap.org`
+
+![nmap 1](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/a5be0651-386e-433e-bdc5-5672c7615dc8)
+
+Here `-sV` Flag denotes version scan which will display the version of the software running in the specific port.
+
+`nmap -sV -p80 scanme.nmap.org`
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/56aa8ddc-ccb3-41a6-8399-bd362a6e9dc7)
+
+Here `-p` Flag Denotes the service running on the particular specified port here port 80, If we Specify `-p-` it will scan all the 65535 ports.
+
+
+***
+
+### > **Netdiscover**
+
+Netdiscover is a network reconnaissance tool used for passive host discovery. Operating at the link layer, it sends ARP (Address Resolution Protocol) requests to identify and list devices on a local network. Netdiscover can quickly reveal active hosts, their IP addresses, and corresponding MAC addresses, providing valuable information for network mapping and security assessments.
+
+`sudo netdiscover`
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/bdbf7b20-6bfd-4d61-ae02-38a385f31aa5)
+
+***
+
+### > **dnsenum**
+
+DNSenum is a DNS enumeration tool designed for information gathering in ethical hacking scenarios. It systematically queries DNS servers to discover information about a domain, including subdomains, mail servers, and name servers. The tool employs various techniques such as brute-force, dictionary attacks, and zone transfers to compile a comprehensive list of DNS-related data.
+
+`dnsenum amrita.edu`
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/96981731-0029-44d7-a1a1-bb829533b94b)
+
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/17a1e99b-b7b4-46e2-89c7-a013a8504d89)
+
+## 2. Vulnerability Analysis
+
+### > **Nikto**
+
+Nikto is a popular open-source web server scanner that helps identify potential security vulnerabilities on web servers. It's designed to perform comprehensive tests on web servers to discover common issues and misconfigurations that could be exploited by attackers.
+
+`nikto -h www.webpagetest.org`
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/0c7790bc-d504-43c2-a10d-e76424fb5d01)
+
+To test the https secure website, we need to add the flag `-ssl` and to export the scan result we need to add `-o` flag.
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/0cb3392c-9c96-4ffd-a72f-959444efbd74)
+
+***
+
+### > **Nmap Scripting Engine (NSE)**
+
+The Nmap Scripting Engine (NSE) is a powerful component of the Nmap (Network Mapper) tool that allows users to automate a variety of tasks during network exploration and security scanning. NSE is designed to extend the functionality of Nmap by enabling users to run scripts to perform tasks beyond traditional port scanning. These scripts can be used to gather additional information about target systems, detect vulnerabilities, or even automate exploitation. Nmap Scripts are written in Lua Language.
+
+Nmap script scan can be done by adding `-sC` flag to the nmap command.
+
+`nmap -sV -sC 10.11.117.86`
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/3fcdef3b-574e-4f01-b43a-9dc68692621f)
+
+We Can check specify scripts for the service by adding flag `--script <script-name>`
+
+`nmap -p21 --script ftp-anon 10.11.117.86`
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/264eaa0f-74ee-46eb-ab12-2e6bc5031b85)
+
+***
+
+### > **Legion**
+
+Legion tool is a super-extensible and semi-automated network penetration testing framework. Legion is very easy to operate. GUI with panels and a long list of options that allow pentesters to quickly find and exploit attack vectors on hosts. Automatic detection of CVEs (Common Vulnerabilities and Exposures and CPEs (Common Platform Enumeration). For Demonstration Metasploitable 2.0 is used as target Machine.
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/63a76e57-53d1-4021-8837-34d3a2a4f030)
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/8b046922-ac73-44df-8b3f-2cfe38c611f0)
+
+
+## 3. Web Application Analysis
+
+### > Gobuster: Web Crawler and Directory Enumeration
+
+Gobuster is an open-source tool designed for scanning web applications to discover hidden files and directories. It is commonly used in penetration testing and ethical hacking activities to identify potential vulnerabilities in web servers. Gobuster works by sending HTTP requests to a target server and analyzing the responses to determine the existence of directories or files that may not be directly accessible through the web interface.
+
+gobuster command format: `gobuster dir -u <target-machine-ip> -w <wordlist-location>`
+
+`gobuster dir -u 10.11.117.86 -w /usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt -x .php,.html,.js`
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/135a2aa7-9475-4961-ac8a-ef504ddba308)
+
+Here `dir` flag denotes directory, `-u` denotes the url, `-w` denotes the wordlist, `-x` denotes the extension.
