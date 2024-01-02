@@ -181,7 +181,7 @@ To Get Description of the exploit type the following command `show info`
 
 ![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/6a5d93a8-ef24-41ea-bb1b-a64c0d87db90)
 
-Change the Following Parameters that is marked as yes in Required Section, Here RHOSTS Denoted the Target Machine IP and RPORT denotes the Target machine port.
+Change the Following Parameters that is marked as yes in Required Section, Here `RHOSTS` Denoted the Target Machine IP and `RPORT` denotes the Target machine port.
 
 ![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/8e72c322-4c72-473a-9141-afaf12ee8c07)
 
