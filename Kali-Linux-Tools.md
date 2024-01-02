@@ -189,3 +189,10 @@ To Verify Our Attack is Successful We can see the IPCONFIG on the shell, and we 
 
 ![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/e23f9cd0-8dc1-49ee-93e8-3f680e3227a5)
 
+### > Searchsploit
+
+Searchsploit is a command-line utility within the Metasploit Framework that enables users to search a local repository of known exploits and vulnerabilities. It helps security professionals quickly locate and retrieve relevant exploit code, making it a valuable tool for penetration testing and vulnerability research. Users can search for specific vulnerabilities to identify associated exploit scripts, simplifying the process of testing and securing systems. Though Metasploit is an automated way of attacking a system and give a shell, In Searchsploit we need to search for specific vulnerability, and we need to import to our current Working Directory and find a way to run the exploit in the target system.
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/91f9697a-4113-4d10-a34d-3cd1d7dccee1)
+
+To Use the Exploit in the Search list type the following command `searchsploit -m /location/of/Exploit`
