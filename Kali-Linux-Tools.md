@@ -156,5 +156,36 @@ Getting the total database tables for the website:
 ![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/5964ce5c-0889-448a-bad7-32e4841a9a65)
 ![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/5818383d-98b2-4c78-8066-c713696cca3a)
 
+***
 
+## 8. Exploitation Tools
+
+### > Metasploit Framework
+Metasploit Framework is a powerful open-source penetration testing tool that helps security professionals identify and exploit vulnerabilities in computer systems. It provides a comprehensive set of pre-built exploits, payloads, and auxiliary modules, making it easier to test and secure systems. Metasploit allows users to simulate real-world cyber-attacks and assess the security posture of networks and applications.
+
+For this Demonstration Metasploitable DVWA Vulnerable Machine is set as the target system and we are going to exploit SMB running in port 139 and gain a privileged Reverse Shell
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/cfc082b0-a8b3-4ee0-9b65-6d6ce1ce258b)
+
+To Launch Metasploit Framework Type `msfconsole` in the terminal
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/09f788ba-c2be-4ca4-9c17-25371afc7019)
+
+To Search Exploit Related to SMB Samba Type the command `search samba` in the msfconsole
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/4fcadde8-35ea-484d-949c-42cf02a25ee5)
+
+We are going to use the exploit number 8 to use that type the following command `use 8`
+
+To Get Description of the exploit type the following command `show info`
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/6a5d93a8-ef24-41ea-bb1b-a64c0d87db90)
+
+Change the Following Parameters that is marked as yes in Required Section, Here RHOSTS Denoted the Target Machine IP and RPORT denotes the Target machine port.
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/8e72c322-4c72-473a-9141-afaf12ee8c07)
+
+To Verify Our Attack is Successful We can see the IPCONFIG on the shell, and we can see the IP Address of the Target Machine and below is the Target Machine Screenshot.
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/e23f9cd0-8dc1-49ee-93e8-3f680e3227a5)
 
