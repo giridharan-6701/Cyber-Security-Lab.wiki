@@ -212,6 +212,19 @@ To Crack the Password from the obtained hash, type the following command: `john 
 
 ![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/542fe0d1-ef2a-49ca-8fb0-a2c47b02d86f)
 
+***
+
+## 6. Wireless Attacks
+
+### > Wifite
+
+Wifite is a Python script used for automated wireless auditing and cracking of WEP, WPA, and WPS encrypted networks. It streamlines the process of scanning and attacking wireless networks by automating tasks like capturing handshakes and performing dictionary or brute-force attacks on password security.
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/850143e3-5ee4-42a5-a985-19d53f155f80)
+
+The Above command will list all the wireless devices we need to choose the device and it performs `deauth` attack on the clients then captures the handshake and try to crack the password by brute force method.
+
+***
 
 ## 8. Exploitation Tools
 
@@ -342,7 +355,7 @@ We can any Interface from the list and capture the live network traffic.
 
 ![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/806d56d8-7bec-4c76-b013-f0d2c5507a79)
 
-
+***
 
 
 
