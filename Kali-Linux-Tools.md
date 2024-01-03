@@ -288,3 +288,34 @@ Once the handler is running navigate to File Upload Vulnerability webpage and up
 
 ![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/58e44e3f-d10c-41a8-acb6-a62ab1398e02)
 
+***
+
+## 9. Sniffing and Spoofing
+
+### > macchanger
+
+Macchanger is a command-line tool for changing the MAC (Media Access Control) address of a network interface on a Linux system. It helps enhance privacy and security by allowing users to disguise their device's identity on a network. Macchanger can randomly generate or set a specific MAC address, providing a simple way to avoid tracking and mitigate certain network security risks.
+
+To View the current MAC Address of eth0 type the following command: `macchanger -s eth0`
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/f4be64d3-4f77-4d7e-93d4-8f6b49efcc5d)
+
+To Change the MAC Address of the interface eth0 we need to turn down the eth0 interface, type the following command to perform the mentioned operation: `sudo ifconfig eth0 down`
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/0f9821ad-7b60-43a7-aaa1-57d690535b5c)
+
+To change the Random MAC Address type the following command: `macchanger -r eth0`
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/3ac222cd-6307-448c-9cc3-b80c733d8f96)
+
+To change into specific MAC Address type the following command: `sudo macchanger -m 08:00:27:50:85:c8 eth0`
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/e4986f4c-55a7-4ceb-9dd9-3b165eb23a1b)
+
+***
+
+
+
+
+
+
