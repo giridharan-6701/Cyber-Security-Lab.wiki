@@ -478,3 +478,19 @@ For this Demonstration, we are generating reverse_tcp and upload in the dvwa fil
 Type the following command to listen the traffic: `nc -lvnp 9000 `
 
 ![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/6a357cce-c3db-4fea-9e62-b8f3e170f3e8)
+
+***
+
+### > Powersploit
+
+PowerSploit is a post-exploitation framework for PowerShell, designed for penetration testers and red teamers. It provides a collection of PowerShell scripts to aid in offensive security tasks, including privilege escalation, credential theft, and lateral movement within Windows environments.
+
+`powersploit -h`
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/591fc326-4d47-45fb-bc96-2caccb1e7fa9)
+
+
+For example, To evade Antivirus in the windows machine we can use AntiVirusBypass Payload from powersploit by sending it to target windows machine and create a listener in the attack machine to receive incoming traffic to spawn a shell.
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/dd09bc2b-9ecc-4f71-a1c9-5f941492e83b)
+
