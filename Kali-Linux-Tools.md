@@ -252,6 +252,14 @@ From the list of Available devices, Choose and Device with BSSID and we give the
 
 ***
 
+## 7. Reverse Engineering
+
+### > NASM 
+
+NASM (Netwide Assembler) is an assembly language compiler used for x86 and x86-64 architectures. It translates assembly code into machine code, making it essential for low-level programming and system-level development. 
+
+
+
 ## 8. Exploitation Tools
 
 ### > Metasploit Framework
