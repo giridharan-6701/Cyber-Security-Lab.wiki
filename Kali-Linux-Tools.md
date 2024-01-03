@@ -332,6 +332,17 @@ To Display the Captured Packets, type the following command: sudo tcpdump -r sam
 
 ***
 
+### > Wireshark
+
+Wireshark is a graphical network protocol analyzer that captures and inspects packets on a network in real-time. It provides a user-friendly interface to analyze and display detailed information about the data exchanged between devices. Wireshark supports various protocols, allowing users to troubleshoot network issues, identify security threats, and gain insights into network communication.
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/22add8c2-59e2-4c59-a512-1ff477f793d6)
+
+We can any Interface from the list and capture the live network traffic.
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/806d56d8-7bec-4c76-b013-f0d2c5507a79)
+
+
 
 
 
