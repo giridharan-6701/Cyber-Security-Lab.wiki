@@ -275,7 +275,36 @@ For reverse engineering purpose we can use tools like objdump or radare2 to get 
 
 ### > Radare2
 
+Radare2 is a powerful open-source framework for reverse engineering, binary analysis, and debugging. It provides a command-line interface and a visual mode for analyzing executable files across various platforms and architectures. Radare2 supports disassembly, debugging, and patching of binaries, making it valuable for security researchers, malware analysts, and developers.
 
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/faaa26d1-f4f1-4051-b7af-cb45183bcf11)
+
+option `-d`, disassemble from hexpair bytes. For example, 90 corresponds to a nop operation.
+And if we want to retrieve the hexadecimal code of an instruction: `rasm2 "<instruction>"`
+
+Create a simple c program for analyzing the working of radare2.
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/b1882ba6-cba3-4ebd-9a22-636a6a0dacc2)
+
+Disassembling the Binary:
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/01747500-102c-4883-905b-16724907e6d8)
+
+***
+
+### > CLANG
+
+Clang is a C, C++, and Objective-C compiler front end based on the LLVM (Low Level Virtual Machine) compiler infrastructure. It aims to provide fast compilation, excellent diagnostics, and support for various platforms. 
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/781d2311-6955-4a57-bfaa-11788f2fb5e2)
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/00d3a6ee-69be-4335-b83f-e531618b56cb)
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/54a8f7ac-922a-4f49-a5af-ba219c3dca1f)
+
+Optimization: Clang offers various optimization options (-O1, -O2, -O3) to enhance code performance.
+
+***
 
 ## 8. Exploitation Tools
 
