@@ -226,6 +226,32 @@ The Above command will list all the wireless devices we need to choose the devic
 
 ***
 
+### > Aircrack-ng
+
+Aircrack-ng is a powerful suite of tools for assessing and cracking Wi-Fi security. It includes utilities for capturing wireless packets, analyzing WEP and WPA/WPA2 handshakes, and performing dictionary or brute-force attacks to recover Wi-Fi passwords. Aircrack-ng is widely used by security professionals and ethical hackers to test the vulnerability of wireless networks, helping improve their security.
+
+First step is to change the wireless adapter to monitor mode, type the following command:  `airmon-ng start wlan0 `
+
+To list all the available networks, type the following command: `airodump-ng`
+
+We can see Various wifi with BSSID Channel Number, etc. We can select any BSSID and we can monitor it by typing the command: `airodump-ng -c 10 --bssid of the network -w interface name`
+
+It is showing the information about the station that is connected to us can send the `deauthentication `codes and capture the handshake. For sending the `deauthentication `following the command: `aireplay-ng -0 2 -a _STATION BSSID_ -c _NETWORK BSSID_ wireless interface`. It waits and capture the packet and using the .pcap file we can crack the password.
+
+***
+
+### > Reaver
+
+Reaver is a command-line tool designed for brute-force attacks on Wi-Fi Protected Setup (WPS) enabled routers. It exploits vulnerabilities in the WPS protocol to recover the router's WPA/WPA2 passphrase. Reaver automates the process by attempting numerous PIN combinations, making it effective against routers with weak or default WPS PINs.
+
+To list all the available networks, type the following command: `sudo airodump-ng wlan0mon`
+
+From the list of Available devices, Choose and Device with BSSID and we give the input to the reaver and tries to brute force the password.
+
+`sudo reaver -i wlan0mon -b 7C:45:D0:0B:60:E8 -v` this command will bruteforce password.
+
+***
+
 ## 8. Exploitation Tools
 
 ### > Metasploit Framework
