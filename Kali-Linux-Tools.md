@@ -258,6 +258,23 @@ From the list of Available devices, Choose and Device with BSSID and we give the
 
 NASM (Netwide Assembler) is an assembly language compiler used for x86 and x86-64 architectures. It translates assembly code into machine code, making it essential for low-level programming and system-level development. 
 
+To install NASM, type the following command: `sudo apt install nasm`
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/ef6bb51a-9117-4930-b12b-e3f1605471de)
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/7066c725-4711-43f0-abd5-b81761b84683)
+
+Use NASM to assemble the code and create an executable file and then run the generated executable.
+We will get the output as Hello, World!
+
+For reverse engineering purpose we can use tools like objdump or radare2 to get the generated binary.
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/1212c3bd-2ad0-42fc-b099-a0f538bf0f83)
+
+***
+
+### > Radare2
+
 
 
 ## 8. Exploitation Tools
