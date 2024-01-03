@@ -314,6 +314,23 @@ To change into specific MAC Address type the following command: `sudo macchanger
 
 ***
 
+### > tcpdump 
+
+Tcpdump is a command-line packet analyzer for Unix-like operating systems. It captures and displays network traffic in real-time or saves it to a file for later analysis. Tcpdump allows users to inspect and filter network packets based on various criteria such as protocols, IP addresses, and ports.
+
+To display the total interfaces available in the system, type the following command: `tcpdump -D`
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/2c522e20-5d7b-499d-8c10-80b2d728e868)
+
+To Choose a following interface and capture traffic and save the traffic, type the following command:`tcpdump -i eth0 -w sample.pcap`
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/f1f9bc2c-23af-4e87-9387-8e52f899fd72)
+
+To Display the Captured Packets, type the following command: sudo tcpdump -r sample.pcap
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/3cb9a675-cd1c-4c15-a52c-0829374d44f1)
+
+***
 
 
 
