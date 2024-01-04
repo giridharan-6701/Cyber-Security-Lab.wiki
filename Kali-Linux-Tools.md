@@ -576,3 +576,24 @@ Cutycapt is a command-line utility that allows users to capture screenshots of w
 ![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/1cadacb0-6128-4f7f-b237-24f92b7db232)
 
 ***
+
+### 12.3 RecordMyDesktop
+
+RecordMyDesktop is a screen recording application for Linux that allows users to capture desktop activities and create video recordings. It offers options for recording the entire screen or a specific area, along with audio capture. RecordMyDesktop produces output in the Ogg Theora format and is popular for creating tutorials, demonstrations, or sharing desktop sessions on Linux platforms.
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/f860efb3-6c0c-4ed2-a633-7402805d63f8)
+
+***
+
+## 13. Social Engineering Tools
+
+### 13.1 Social Engineering Toolkit (SET)
+
+The Social Engineering Toolkit (SET) is an open-source framework designed for ethical hacking and penetration testing. It automates various social engineering attacks, including phishing, credential harvesting, and malicious website creation. SET provides a user-friendly interface to perform targeted attacks, helping security professionals assess the susceptibility of individuals or organizations to social engineering tactics. Its features include payload creation, email and SMS spoofing, making it a comprehensive tool for testing and improving security awareness.
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/f9800ff8-2045-4cb0-a4c0-e5ca97e791d4)
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/b8595893-bde3-431b-b7b6-bf985c457987)
+
+***
+
