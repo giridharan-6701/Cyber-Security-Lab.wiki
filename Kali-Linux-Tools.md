@@ -494,3 +494,39 @@ For example, To evade Antivirus in the windows machine we can use AntiVirusBypas
 
 ![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/dd09bc2b-9ecc-4f71-a1c9-5f941492e83b)
 
+***
+
+## 11. Forensics
+
+### > Scalpel
+
+Scalpel is an open-source file carving and data recovery tool used to extract specific file types from corrupted or damaged storage media. Operating at a low level, Scalpel searches for file signatures and headers to reconstruct files, making it effective in retrieving data from fragmented or partially overwritten storage. It is commonly employed in digital forensics and data recovery scenarios where the file system is compromised or inaccessible.
+
+`scalpel -h`
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/973f10f6-7700-4cff-9e4d-6f6b04d5d9d0)
+
+
+### > Binwalk
+
+Binwalk is a command-line tool designed for analyzing and extracting information from binary files, including firmware images and other embedded systems data. It identifies file signatures, compression, and encryption within binaries, aiding in reverse engineering and vulnerability analysis. Binwalk is widely used in cybersecurity for examining firmware, identifying hidden files, and uncovering potential security issues in embedded systems and IoT devices.
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/04724f6d-618e-43ac-89e0-90b179a2b733)
+
+Consider the below image, we are going to check whether any hidden files are there in the image. 
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/742c5d6f-d9a8-462b-bf07-c634f6f471ef)
+
+`binwalk hell.jpg`
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/fbcb6519-0858-4865-8435-901caf1cf115)
+
+There is a .txt file embedded to extract the .txt file, type the following command:
+
+`binwalk hell.jpg -e`
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/91851b32-4af4-4b35-91e9-b8d522295e03)
+
+***
+
+### > 
