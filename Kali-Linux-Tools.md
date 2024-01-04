@@ -529,4 +529,8 @@ There is a .txt file embedded to extract the .txt file, type the following comma
 
 ***
 
-### > 
+### > Bulk Extractor 
+
+Bulk Extractor is a digital forensics tool designed for extracting valuable information from large datasets. It automatically scans files and unstructured data to identify and catalog artifacts such as email addresses, credit card numbers, and other potential evidence. Bulk Extractor is commonly used in cybersecurity and law enforcement investigations to streamline the process of locating critical information within digital evidence.
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/4f95b233-abe5-429d-a182-a3e2ccc91d7e)
