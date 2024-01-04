@@ -597,3 +597,14 @@ The Social Engineering Toolkit (SET) is an open-source framework designed for et
 
 ***
 
+### 13.2 Maltego
+
+Maltego is a powerful open-source intelligence (OSINT) and data visualization tool used for link analysis and information gathering. It enables users to visualize complex relationships between entities on the internet, such as people, organizations, and websites. Maltego aggregates data from various sources, including public databases and social networks, providing a comprehensive view of interconnected information. 
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/e1dcea71-c042-4370-b0cd-ffa0af497b09)
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/ca767e5b-c5b0-4020-8e5e-426cf344ff07)
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/bb052fe4-c7e1-42c0-b629-de15f8532b71)
+
+
