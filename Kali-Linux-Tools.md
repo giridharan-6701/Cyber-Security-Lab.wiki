@@ -569,7 +569,7 @@ Cutycapt is a command-line utility that allows users to capture screenshots of w
 
 ![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/fb386fee-2283-4872-8d36-115aacde67fc)
 
-display google.png
+`display google.png`
 
 ![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/93d13474-8a88-4e71-9719-1f35825e2959)
 
