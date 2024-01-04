@@ -536,3 +536,43 @@ Bulk Extractor is a digital forensics tool designed for extracting valuable info
 `bulk_extractor -h`
 
 ![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/4f95b233-abe5-429d-a182-a3e2ccc91d7e)
+
+***
+
+## 12. Reporting Tools
+
+### > Pipal 
+
+Pipal serves as a tool for studying and analyzing password data, offering insights into password security by examining lists and patterns. Its functionality aids in recognizing common or weak passwords, contributing to the assessment of overall password strength and potential vulnerabilities.
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/f4c1fa74-2564-44d0-9ef7-60dddc02f6a8)
+
+Creating a wordlist password.txt and performing its evaluation using pipal tool.
+
+`pipal password.txt`
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/92c15372-fd6e-44c5-8d37-6122c3ed807c)
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/fd77f635-b481-4806-9500-e87c28810213)
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/8d5c5c87-f821-4010-a935-f910c89f6126)
+
+***
+
+### > Cutycapt
+
+Cutycapt is a command-line utility that allows users to capture screenshots of web pages. It utilizes the WebKit rendering engine to convert HTML or web pages into various image formats. Cutycapt is commonly used in scripting and automated processes for generating website thumbnails, monitoring web content, or creating visual archives.
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/74e14fd2-6282-4239-836b-43be5f413f16)
+
+`cutycapt --url=www.google.com --out=google.png`
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/fb386fee-2283-4872-8d36-115aacde67fc)
+
+display google.png
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/93d13474-8a88-4e71-9719-1f35825e2959)
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/1cadacb0-6128-4f7f-b237-24f92b7db232)
+
+***
