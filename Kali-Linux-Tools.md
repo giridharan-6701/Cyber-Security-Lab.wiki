@@ -1,6 +1,6 @@
-In Kali Linux Tools are Categorized into 13 sections:
+
 ## 1. Information Gathering
-### > **Nmap Tool**
+### 1.1 **Nmap Tool**
 
 Nmap [Network Mapper] is an open-Source tool used for network exploration and security auditing. It can also use for port scanning and also there is a variety of options available in Nmap like Stealth Scan, OS detection Scan, Aggression mode scan and also, we can check the version of the software running in a specific port and Nmap also has built-in scripts which can used to check whether the target system has vulnerabilities. Example: We can check if anonymous ftp login is available in the Target System by adding the following flag –-script=ftp-anon. 
 
@@ -19,7 +19,7 @@ Here `-p` Flag Denotes the service running on the particular specified port here
 
 ***
 
-### > **Netdiscover**
+### 1.2 **Netdiscover**
 
 Netdiscover is a network reconnaissance tool used for passive host discovery. Operating at the link layer, it sends ARP (Address Resolution Protocol) requests to identify and list devices on a local network. Netdiscover can quickly reveal active hosts, their IP addresses, and corresponding MAC addresses, providing valuable information for network mapping and security assessments.
 
@@ -29,7 +29,7 @@ Netdiscover is a network reconnaissance tool used for passive host discovery. Op
 
 ***
 
-### > **dnsenum**
+### 1.3 **dnsenum**
 
 DNSenum is a DNS enumeration tool designed for information gathering in ethical hacking scenarios. It systematically queries DNS servers to discover information about a domain, including subdomains, mail servers, and name servers. The tool employs various techniques such as brute-force, dictionary attacks, and zone transfers to compile a comprehensive list of DNS-related data.
 
@@ -42,7 +42,7 @@ DNSenum is a DNS enumeration tool designed for information gathering in ethical 
 
 ## 2. Vulnerability Analysis
 
-### > **Nikto**
+### 2.1 **Nikto**
 
 Nikto is a popular open-source web server scanner that helps identify potential security vulnerabilities on web servers. It's designed to perform comprehensive tests on web servers to discover common issues and misconfigurations that could be exploited by attackers.
 
@@ -56,7 +56,7 @@ To test the https secure website, we need to add the flag `-ssl` and to export t
 
 ***
 
-### > **Nmap Scripting Engine (NSE)**
+### 2.2 **Nmap Scripting Engine (NSE)**
 
 The Nmap Scripting Engine (NSE) is a powerful component of the Nmap (Network Mapper) tool that allows users to automate a variety of tasks during network exploration and security scanning. NSE is designed to extend the functionality of Nmap by enabling users to run scripts to perform tasks beyond traditional port scanning. These scripts can be used to gather additional information about target systems, detect vulnerabilities, or even automate exploitation. Nmap Scripts are written in Lua Language.
 
@@ -74,7 +74,7 @@ We Can check specify scripts for the service by adding flag `--script <script-na
 
 ***
 
-### > **Legion**
+### 2.3 **Legion**
 
 Legion tool is a super-extensible and semi-automated network penetration testing framework. Legion is very easy to operate. GUI with panels and a long list of options that allow pentesters to quickly find and exploit attack vectors on hosts. Automatic detection of CVEs (Common Vulnerabilities and Exposures and CPEs (Common Platform Enumeration). For Demonstration Metasploitable 2.0 is used as target Machine.
 
@@ -85,7 +85,7 @@ Legion tool is a super-extensible and semi-automated network penetration testing
 
 ## 3. Web Application Analysis
 
-### > Gobuster: Web Crawler and Directory Enumeration
+### 3.1 Gobuster: Web Crawler and Directory Enumeration
 
 Gobuster is an open-source tool designed for scanning web applications to discover hidden files and directories. It is commonly used in penetration testing and ethical hacking activities to identify potential vulnerabilities in web servers. Gobuster works by sending HTTP requests to a target server and analyzing the responses to determine the existence of directories or files that may not be directly accessible through the web interface.
 
@@ -99,7 +99,7 @@ Here `dir` flag denotes directory, `-u` denotes the url, `-w` denotes the wordli
 
 ***
 
-### > Whatweb
+### 3.2 Whatweb
 
 WhatWeb is a reconnaissance tool used for web fingerprinting and information gathering. It analyzes web applications to identify technologies, frameworks, and components used in their construction. By examining HTTP headers, HTML, and other page elements, WhatWeb provides insights into the target's stack, enabling security professionals to assess potential vulnerabilities.
 
@@ -109,7 +109,7 @@ WhatWeb is a reconnaissance tool used for web fingerprinting and information gat
 
 ***
 
-### > Burpsuite
+### 3.3 Burpsuite
 
 Burp Suite is a popular web application security testing tool used for identifying vulnerabilities. It provides features for scanning, crawling, and manipulating web applications during penetration testing. Burp Suite allows security professionals to intercept and modify web traffic, analyze requests and responses, and discover potential security issues like SQL injection and cross-site scripting.
 
@@ -117,7 +117,7 @@ Burp Suite is a popular web application security testing tool used for identifyi
 
 ## 4. Database Assessment
 
-### > SQLMAP
+### 4.1 SQLMAP
 
 SQLMAP is a powerful open-source penetration testing tool designed for detecting and exploiting SQL injection vulnerabilities in web applications. Developed in Python, it automates the process of identifying and exploiting database vulnerabilities by leveraging a wide range of techniques. SQLMAP supports various database management systems, including MySQL, Oracle, PostgreSQL, and Microsoft SQL Server.
 
@@ -160,7 +160,7 @@ Getting the total database tables for the website:
 
 ## 5. Password Attacks
 
-### > Hashcat
+### 5.1 Hashcat
 
 Hashcat is a popular open-source password recovery tool that uses brute-force and dictionary attacks to crack password hashes. It supports a wide range of hashing algorithms and can utilize the computing power of GPUs for faster cracking. Hashcat is often employed for security audits and penetration testing to assess the strength of passwords and identify potential vulnerabilities in systems. Its versatility and speed make it a valuable tool for cybersecurity professionals.
 
@@ -176,7 +176,7 @@ Hashcat general command syntax is: `hashcat -m value -a value hashfile wordlist`
 
 ***
 
-### > Hydra
+### 5.2 Hydra
 
 Hydra is a powerful and versatile password-cracking tool used for online attacks against various network protocols. It supports multiple attack types, including brute-force, dictionary attacks, and hybrid attacks, making it effective for gaining unauthorized access to systems and services. Hydra is known for its flexibility, enabling users to target a wide range of protocols such as HTTP, FTP, SSH, and more, making it a popular choice for security professionals and attackers alike in penetration testing and security assessments.
 
@@ -192,7 +192,7 @@ For this Demonstration, we are going to create a new user and trying to brute fo
 
 ***
 
-### > JohnTheRipper
+### 5.3 JohnTheRipper
 
 John the Ripper is a widely used open-source password cracking tool. It employs various attack methods, such as dictionary attacks and brute force, to discover weak passwords. John the Ripper supports multiple hash algorithms and is known for its speed and versatility in password cracking tasks. It's commonly used by security professionals and penetration testers to assess the strength of passwords and enhance overall system security.
 
@@ -216,7 +216,7 @@ To Crack the Password from the obtained hash, type the following command: `john 
 
 ## 6. Wireless Attacks
 
-### > Wifite
+### 6.1 Wifite
 
 Wifite is a Python script used for automated wireless auditing and cracking of WEP, WPA, and WPS encrypted networks. It streamlines the process of scanning and attacking wireless networks by automating tasks like capturing handshakes and performing dictionary or brute-force attacks on password security.
 
@@ -226,7 +226,7 @@ The Above command will list all the wireless devices we need to choose the devic
 
 ***
 
-### > Aircrack-ng
+### 6.2 Aircrack-ng
 
 Aircrack-ng is a powerful suite of tools for assessing and cracking Wi-Fi security. It includes utilities for capturing wireless packets, analyzing WEP and WPA/WPA2 handshakes, and performing dictionary or brute-force attacks to recover Wi-Fi passwords. Aircrack-ng is widely used by security professionals and ethical hackers to test the vulnerability of wireless networks, helping improve their security.
 
@@ -240,7 +240,7 @@ It is showing the information about the station that is connected to us can send
 
 ***
 
-### > Reaver
+### 6.3 Reaver
 
 Reaver is a command-line tool designed for brute-force attacks on Wi-Fi Protected Setup (WPS) enabled routers. It exploits vulnerabilities in the WPS protocol to recover the router's WPA/WPA2 passphrase. Reaver automates the process by attempting numerous PIN combinations, making it effective against routers with weak or default WPS PINs.
 
@@ -254,7 +254,7 @@ From the list of Available devices, Choose and Device with BSSID and we give the
 
 ## 7. Reverse Engineering
 
-### > NASM 
+### 7.1 NASM 
 
 NASM (Netwide Assembler) is an assembly language compiler used for x86 and x86-64 architectures. It translates assembly code into machine code, making it essential for low-level programming and system-level development. 
 
@@ -273,7 +273,7 @@ For reverse engineering purpose we can use tools like objdump or radare2 to get 
 
 ***
 
-### > Radare2
+### 7.2 Radare2
 
 Radare2 is a powerful open-source framework for reverse engineering, binary analysis, and debugging. It provides a command-line interface and a visual mode for analyzing executable files across various platforms and architectures. Radare2 supports disassembly, debugging, and patching of binaries, making it valuable for security researchers, malware analysts, and developers.
 
@@ -292,7 +292,7 @@ Disassembling the Binary:
 
 ***
 
-### > CLANG
+### 7.3 CLANG
 
 Clang is a C, C++, and Objective-C compiler front end based on the LLVM (Low Level Virtual Machine) compiler infrastructure. It aims to provide fast compilation, excellent diagnostics, and support for various platforms. 
 
@@ -308,7 +308,7 @@ Optimization: Clang offers various optimization options (-O1, -O2, -O3) to enhan
 
 ## 8. Exploitation Tools
 
-### > Metasploit Framework
+### 8.1 Metasploit Framework
 Metasploit Framework is a powerful open-source penetration testing tool that helps security professionals identify and exploit vulnerabilities in computer systems. It provides a comprehensive set of pre-built exploits, payloads, and auxiliary modules, making it easier to test and secure systems. Metasploit allows users to simulate real-world cyber-attacks and assess the security posture of networks and applications.
 
 For this Demonstration Metasploitable DVWA Vulnerable Machine is set as the target system and we are going to exploit SMB running in port 139 and gain a privileged Reverse Shell
@@ -339,7 +339,7 @@ To Verify Our Attack is Successful We can see the IPCONFIG on the shell, and we 
 
 ***
 
-### > Searchsploit
+### 8.2 Searchsploit
 
 Searchsploit is a command-line utility within the Metasploit Framework that enables users to search a local repository of known exploits and vulnerabilities. It helps security professionals quickly locate and retrieve relevant exploit code, making it a valuable tool for penetration testing and vulnerability research. Users can search for specific vulnerabilities to identify associated exploit scripts, simplifying the process of testing and securing systems. Though Metasploit is an automated way of attacking a system and give a shell, In Searchsploit we need to search for specific vulnerability, and we need to import to our current Working Directory and find a way to run the exploit in the target system.
 
@@ -349,7 +349,7 @@ To Use the Exploit in the Search list type the following command `searchsploit -
 
 ***
 
-### > msfvenom
+### 8.3 msfvenom
 
 Msfvenom is a versatile command-line tool in the Metasploit Framework used for generating customized payloads and shellcode. It allows security professionals to create malicious executables or scripts tailored to exploit specific vulnerabilities. Msfvenom supports various output formats and platforms, enabling the creation of payloads suitable for diverse scenarios, such as remote code execution or privilege escalation during penetration testing and ethical hacking activities.
 
@@ -385,7 +385,7 @@ Once the handler is running navigate to File Upload Vulnerability webpage and up
 
 ## 9. Sniffing and Spoofing
 
-### > macchanger
+### 9.1 macchanger
 
 Macchanger is a command-line tool for changing the MAC (Media Access Control) address of a network interface on a Linux system. It helps enhance privacy and security by allowing users to disguise their device's identity on a network. Macchanger can randomly generate or set a specific MAC address, providing a simple way to avoid tracking and mitigate certain network security risks.
 
@@ -407,7 +407,7 @@ To change into specific MAC Address type the following command: `sudo macchanger
 
 ***
 
-### > tcpdump 
+### 9.2 tcpdump 
 
 Tcpdump is a command-line packet analyzer for Unix-like operating systems. It captures and displays network traffic in real-time or saves it to a file for later analysis. Tcpdump allows users to inspect and filter network packets based on various criteria such as protocols, IP addresses, and ports.
 
@@ -425,7 +425,7 @@ To Display the Captured Packets, type the following command: sudo tcpdump -r sam
 
 ***
 
-### > Wireshark
+### 9.3 Wireshark
 
 Wireshark is a graphical network protocol analyzer that captures and inspects packets on a network in real-time. It provides a user-friendly interface to analyze and display detailed information about the data exchanged between devices. Wireshark supports various protocols, allowing users to troubleshoot network issues, identify security threats, and gain insights into network communication.
 
@@ -439,7 +439,7 @@ We can any Interface from the list and capture the live network traffic.
 
 ## 10. Post Exploitation
 
-### > Weevely
+### 10.1 Weevely
 
 Weevely is a lightweight and stealthy web shell used for penetration testing and ethical hacking. Written in Python, it allows remote access to web servers by creating a backdoor through a single-line PHP script. Weevely provides a command-line interface for executing various commands, file manipulation, and privilege escalation on the target server.
 
@@ -467,7 +467,7 @@ To get reverse shell, type the following command: `weevely http://10.11.137.86/d
 
 ***
 
-### > Netcat
+### 10.2 Netcat
 
 Netcat, often referred to as "nc," is a versatile networking utility used for reading from and writing to network connections. It can function as a simple TCP or UDP client or server, facilitating data transfer across networks. Netcat is commonly used for port scanning, file transfers, and establishing network connections.
 
@@ -481,7 +481,7 @@ Type the following command to listen the traffic: `nc -lvnp 9000 `
 
 ***
 
-### > Powersploit
+### 10.3 Powersploit
 
 PowerSploit is a post-exploitation framework for PowerShell, designed for penetration testers and red teamers. It provides a collection of PowerShell scripts to aid in offensive security tasks, including privilege escalation, credential theft, and lateral movement within Windows environments.
 
@@ -498,7 +498,7 @@ For example, To evade Antivirus in the windows machine we can use AntiVirusBypas
 
 ## 11. Forensics
 
-### > Scalpel
+### 11.1 Scalpel
 
 Scalpel is an open-source file carving and data recovery tool used to extract specific file types from corrupted or damaged storage media. Operating at a low level, Scalpel searches for file signatures and headers to reconstruct files, making it effective in retrieving data from fragmented or partially overwritten storage. It is commonly employed in digital forensics and data recovery scenarios where the file system is compromised or inaccessible.
 
@@ -507,7 +507,7 @@ Scalpel is an open-source file carving and data recovery tool used to extract sp
 ![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/973f10f6-7700-4cff-9e4d-6f6b04d5d9d0)
 
 
-### > Binwalk
+### 11.2 Binwalk
 
 Binwalk is a command-line tool designed for analyzing and extracting information from binary files, including firmware images and other embedded systems data. It identifies file signatures, compression, and encryption within binaries, aiding in reverse engineering and vulnerability analysis. Binwalk is widely used in cybersecurity for examining firmware, identifying hidden files, and uncovering potential security issues in embedded systems and IoT devices.
 
@@ -529,7 +529,7 @@ There is a .txt file embedded to extract the .txt file, type the following comma
 
 ***
 
-### > Bulk Extractor 
+### 11.3 Bulk Extractor 
 
 Bulk Extractor is a digital forensics tool designed for extracting valuable information from large datasets. It automatically scans files and unstructured data to identify and catalog artifacts such as email addresses, credit card numbers, and other potential evidence. Bulk Extractor is commonly used in cybersecurity and law enforcement investigations to streamline the process of locating critical information within digital evidence.
 
@@ -541,7 +541,7 @@ Bulk Extractor is a digital forensics tool designed for extracting valuable info
 
 ## 12. Reporting Tools
 
-### > Pipal 
+### 12.1 Pipal 
 
 Pipal serves as a tool for studying and analyzing password data, offering insights into password security by examining lists and patterns. Its functionality aids in recognizing common or weak passwords, contributing to the assessment of overall password strength and potential vulnerabilities.
 
@@ -559,7 +559,7 @@ Creating a wordlist password.txt and performing its evaluation using pipal tool.
 
 ***
 
-### > Cutycapt
+### 12.2 Cutycapt
 
 Cutycapt is a command-line utility that allows users to capture screenshots of web pages. It utilizes the WebKit rendering engine to convert HTML or web pages into various image formats. Cutycapt is commonly used in scripting and automated processes for generating website thumbnails, monitoring web content, or creating visual archives.
 
