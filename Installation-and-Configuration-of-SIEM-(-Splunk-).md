@@ -72,9 +72,36 @@
 
 ***
 
-**Configuration and Installation**
+### **Configuration and Installation**
+
+**Splunk Enterprise Edition (Windows)**
 
 We need to Download Splunk Enterprise Edition and Install it in windows machine as it serves as server, and need to install Splunk Universal Forwarder in Kali Linux as its serves as user.
 
 ![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/021f656b-66a7-408e-b507-1107144b78bf)
+
+The Above is the Splunk Enterprise Edition Dashboard, Navigate to Settings > Forwarding and Receiving > Receive Data > Configure Receiving Set Port 9997 to receive logs from kali machine.
+
+**Splunk Universal Forwarder (Kali Linux) **
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/2543f6ab-d60c-4f9b-a3d8-eff33a690e65)
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/dc62cd06-8069-437a-bf6a-35f5cafab356)
+
+
+Add the forward server and deploy and set deploy poll by entering the above commands:
+
+`sudo ./splunk add forward-server 10.11.129.158:9997` (Window's IP)
+
+`sudo ./splunk set deploy-poll 10.11.137.117:8089` (Kali's IP)
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/710aafa4-cc48-487d-8ac0-8a4671eb0f8d)
+
+Add directory /var/log so that the splunk has access to the logs.
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/d16eab3c-d68d-4c9d-ae59-6dc54c3827f8)
+
+In Windows Machine Open Splunk Dashboard Navigate to Search & Reporting to see the logs. If we need to view the entire logs of a system, then enter index="main" in the search section.
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/7003c0ca-1b4f-4bf9-9f1a-5dd9ce1d8bd3)
 
