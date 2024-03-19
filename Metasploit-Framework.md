@@ -31,3 +31,13 @@ Payloads Modules
 Post Exploitation Modules
 
 > These modules are useful after a machine has been compromised and a Metasploit session has been opened. They perform useful tasks such as gathering, collecting, or enumerating data from a session.
+
+
+### Vulnerability Assessment Using Metasploit
+
+1. Attacker Machine - Kali Linux
+   Victim Machine - Metasploitable2 Linux
+
+Port Scanning of victim Machine using Nmap Tool,
+
+Command - ``
