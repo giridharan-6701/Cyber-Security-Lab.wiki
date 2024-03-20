@@ -3,9 +3,20 @@ a. Use ARP packets to perform the DNS spoofing attack. Whatever the
 website the user types, it should navigate to
 http://testphp.vulnweb.com/login.php as a part of the attack.
 
+Before Arpspoofing the Arp Table of the Victim Machine is,
 
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/33485b1b-6994-4fa4-8f2f-bd24a626799e)
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/0e43d26d-0416-4a3f-836e-e28f125a3a73)
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/a6815fdb-e8d9-40e1-b525-a6c4c060984f)
 
 ![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/49c08a79-37a1-4840-881f-881dba1dcfbc)
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/ba80f437-f963-4ec8-8449-dd07bcab2969)
+
+Here when a DNS request is made by the victim, the request is transferred to the attacker.
+instead of the DNS server or local resolver. By this we can conclude that the DNS is spoofed.
 
 b. Use ICMP Packets to perform only DDOS attacks over the victim.
 
