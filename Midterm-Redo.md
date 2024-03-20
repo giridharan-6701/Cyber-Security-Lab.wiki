@@ -73,6 +73,20 @@ For DNS Spoofing Attack IOC can be :
 * DNS Log Analysis and DNS Traffic Analysis
 * File Hash, Suspicious IP Address and anomalous Login Activity
 
+c. Explore and create an Alert for similar attacks in the Future. (5 Marks)
+
+we should create an alert to monitor such type of events when encountered in future.
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/5bcaefc5-2076-415f-a376-893712221aee)
+
+* First selecting due to which incident, the attack is generated.
+* Select Monitoring tool.
+* Create alerts.
+* Test the alerts.
+* Fine-Tuning the alert.
+* Document the alert rules which are crafts.
+* Continuous Improvement.
+
 3. Use the given PCAP file to analyze and answer the following questions:
 
 a. Decrypt the traffic by cracking the password using appropriate tools and
