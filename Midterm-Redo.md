@@ -1,3 +1,23 @@
+1. Use the arpspoof tool to perform the following attacks [10 Marks]
+a. Use ARP packets to perform the DNS spoofing attack. Whatever the
+website the user types, it should navigate to
+http://testphp.vulnweb.com/login.php as a part of the attack.
+
+
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/49c08a79-37a1-4840-881f-881dba1dcfbc)
+
+b. Use ICMP Packets to perform only DDOS attacks over the victim.
+
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/96932958-70d6-4739-93d7-fc7a451f2167)
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/06de4df0-34e4-4a21-9fb0-fba145f13669)
+
+![image](https://github.com/giridharan-6701/Cyber-Security-Lab/assets/94190302/5b7ebae2-b6e9-47d4-8529-6585e56efbf9)
+
+
+
 3. Use the given PCAP file to analyze and answer the following questions:
 
 a. Decrypt the traffic by cracking the password using appropriate tools and
